@@ -1,23 +1,25 @@
-These
 
-```man pwd```
+
+```pwd``` Print Working Directory
 
 Prints the manual for the **Print Working Directory** command
 
-```man ls```
+```ls``` List all files.  This command won’t list hidden files
+
+```ls-la``` List all files.  This command WILL list all files including hidden. 
 
 Prints the manual for the **List All Files** command
 
-```man cd```
-```man less```
-```man touch```
-```man cp```
-```man mv```
-```man rm```
-```man mkdir```
-```man rmdir```
-```man file```
-```man which```
-```man help```
-```man type```
-```man ls```
+```cd```
+```less```
+```touch```
+```cp```
+```mv```
+```rm```
+```mkdir```
+```rmdir```
+```file```
+```which```
+```help```
+```type```
+```ls```
