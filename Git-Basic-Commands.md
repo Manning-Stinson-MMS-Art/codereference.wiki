@@ -5,7 +5,7 @@ $ sudo apt-get upgrade
 $ sudo apt-get install git
 ```
 
-## Git Commands
+## Most Used
 
 | #  | Command              | Function                               |
 |----|----------------------|----------------------------------------|
