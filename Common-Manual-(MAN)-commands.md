@@ -1,0 +1,10 @@
+# man pwd
+# man ls
+# man cd
+# man less
+# man touch
+# man cp
+# man mv
+# man rm
+# man mkdir
+# man rmdir
