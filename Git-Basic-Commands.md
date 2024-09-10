@@ -1,3 +1,6 @@
+
+![IMG_4354](https://github.com/user-attachments/assets/d2283f58-f535-4705-9508-48b4aa07c35f)
+
 ## How to Install
 
 If git is not already installed on your terminal:
