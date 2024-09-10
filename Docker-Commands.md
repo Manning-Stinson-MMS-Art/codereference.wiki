@@ -1,4 +1,4 @@
-## Docker Commands
+## Most Used Commands
 
 | #  | Command                | Function                                  |
 |----|------------------------|-------------------------------------------|
