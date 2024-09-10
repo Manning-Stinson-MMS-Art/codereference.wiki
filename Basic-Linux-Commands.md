@@ -1,5 +1,3 @@
-
-
 ```pwd``` Print Working Directory
 
 Prints the manual for the **Print Working Directory** command
