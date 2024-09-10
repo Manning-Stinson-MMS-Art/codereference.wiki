@@ -1,5 +1,5 @@
 
-![IMG_4354](https://github.com/user-attachments/assets/d2283f58-f535-4705-9508-48b4aa07c35f)
+![IMG_4353](https://github.com/user-attachments/assets/3d95ec81-1cbd-46bb-89ab-4edef345db71)
 
 ## How to Install
 
