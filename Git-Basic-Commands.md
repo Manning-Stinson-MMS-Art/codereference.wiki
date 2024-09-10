@@ -1,3 +1,5 @@
+## How to Install
+
 If git is not already installed on your terminal:
 
 ``` $ sudo apt-get update
