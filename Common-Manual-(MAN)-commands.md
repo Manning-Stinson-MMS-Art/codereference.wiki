@@ -1,15 +1,15 @@
-## man pwd
-## man ls
-## man cd
-## man less
-## man touch
-## man cp
-## man mv
-## man rm
-## man mkdir
-## man rmdir
-## man file
-## man which
-## man help
-## man type
-## man ls
+```man pwd```
+```man ls```
+```man cd```
+```man less```
+```man touch```
+```man cp```
+```man mv```
+```man rm```
+```man mkdir```
+```man rmdir```
+```man file```
+```man which```
+```man help```
+```man type```
+```man ls```
