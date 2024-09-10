@@ -4,9 +4,9 @@
 
 Prints the manual for the **Print Working Directory** command
 
-```ls``` List all files.  This command won’t list hidden files
+```ls``` List all files.  This command **WILL NOT** list hidden files
 
-```ls-la``` List all files.  This command WILL list all files including hidden. 
+```ls-la``` List all files.  This command **WILL** list all files including hidden. 
 
 Prints the manual for the **List All Files** command
 
