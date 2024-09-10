@@ -8,3 +8,8 @@
 ## man rm
 ## man mkdir
 ## man rmdir
+## man file
+## man which
+## man help
+## man type
+## man ls
